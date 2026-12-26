@@ -53,6 +53,8 @@ jobs:
 
       - name: Scan repository
         uses: aquasecurity/trivy-action@0.35.0
+        env:
+          TRIVY_OFFLINE_SCAN: 'true'
         with:
           version: v0.77.0
           scan-type: fs
